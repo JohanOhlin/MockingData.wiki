@@ -1,4 +1,4 @@
-# There are several ways in which you can contribute to this project
+There are several ways in which you can contribute to this project
 ## Adding country-specific data to enable more countries.
 Only countries that have all required data are enabled for usage. If you're able to help with a complete country, or maybe part of a country, then that would be just great. 
 * Look in the folder `LocationData/CountryData` to view the available countries. You can add new countries as well. 
