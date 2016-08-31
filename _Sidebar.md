@@ -13,4 +13,4 @@ Mocking Data for .NET and .NET core
 - [[Contributions]]
 
 ###Help
-- [MockingData on Stack Overflow](http://stackoverflow.com/questions/tagged/mockingdata.js)
+- [MockingData on Stack Overflow](http://stackoverflow.com/questions/tagged/mockingdata)
