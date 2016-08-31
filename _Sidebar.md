@@ -5,10 +5,10 @@ Mocking Data for .NET and .NET core
 - [[Basic usage]]
 - [[Complex example]]
 - [[Extensions]]
-  - [[Email Extension]]
   - [[Country Extension]]
-  - [[Person Extension]]
+  - [[Email Extension]]
   - [[IT Extension]]
+  - [[Person Extension]]
   - [[Robohash Extension]]
 - [[Contributions]]
 
