@@ -7,6 +7,9 @@ Mocking Data for .NET and .NET core
 - [[Extensions]]
   - [[Email Extension]]
   - [[Country Extension]]
+  - [[Person Extension]]
+  - [[IT Extension]]
+  - [[Robohash Extension]]
 - [[Contributions]]
 
 ###Help
