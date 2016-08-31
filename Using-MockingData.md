@@ -13,3 +13,27 @@ To get 20 persons with random data as described above simply write:
 >                 })
 >                 .Take(20);
 
+The class MockingDataGenerator is the heart of the library and exposes the most important features.
+
+## RandomGenerator
+This class can generate a range of different numbers and texts. It's a helper class used throughout the library, but can also be used directly if needed.
+
+## RandomPersons (extension)
+Gives you access to a stream of Person objects with randomly localized structured information. The
+
+## Other extensions
+Most of the generators in the MockingDataGenerator class are extensions in the library. Each extension has a set of pre-defined settings for how the random data is to be generated. But these settings can be altered through the extensions' initiator.
+
+>     var md = new MockingDataGenerator();
+>     var emailGenerator = md.ExtensionService
+>               .EmailExtensionInitiator()
+>               .WithEmailNamePattern(p => $"{p.LastName}.{p.FirstName}")
+>               .WithDomainNames(new List<string> { "mycompany.com"})
+>               .Create();
+>     md.ExtensionService.RegisterGenerator(emailGenerator);
+
+In the example above we're using the ExtensionService to access the initiator for the EmailGenerator. We then specify that only one single domain can be used and also the rules for how a Person object should be used when creating the name part of the email address.
+
+Finally, we also create a new EmailGenerator from the initiator by calling the Create() function and then register it in the ExtensionService as the new generator of choice. 
+
+A generator works just fine by itself without being registered in the ExtensionService. But the ExtensionService is used by the Person object to serve extension functionality (i.e. how to generate emails) when generating the random data. The only way to change the behaviour here is to change the registered extension. 
