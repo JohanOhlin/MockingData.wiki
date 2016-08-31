@@ -1,0 +1,1 @@
+The Email Extension creates email addresses based upon user specifications. 
