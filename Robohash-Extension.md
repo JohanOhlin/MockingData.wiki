@@ -1,0 +1,1 @@
+The Robohash Extension creates links to Robohash images based upon user specification
