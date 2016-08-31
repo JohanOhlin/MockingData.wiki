@@ -1,0 +1,1 @@
+The Country Extension selects random countries based upon user specifications.
