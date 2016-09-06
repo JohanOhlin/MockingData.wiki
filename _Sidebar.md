@@ -1,5 +1,5 @@
 ![Mocking Data logo](https://raw.githubusercontent.com/wiki/JohanOhlin/MockingData/md_logo_small.jpg)
-Mocking Data for .NET and .NET core
+Mocking Data generator for .NET and .NET core
 ===============
 
 - [[Home]]
