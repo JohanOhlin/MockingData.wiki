@@ -1,4 +1,6 @@
-The key feature in this library is its ability to create random persons with realistic data. If you ask for a person with a random FirstName, LastName and City, the system would randomly select a country to get localized versions of first and last names. The system would then select a state to finally select a city.
+The Mocking Data library is a structured localized random generator for .NET and .NET Core. It can create realistic simulation data with focus on persons/users/customers and settings related to them. 
+
+In the centre of the library you have a Person generator that generates Person objects. Each object has a number of properties that are randomly generated as you access them. Most of the data is localized so if a person is randomly selected US as country, then on the state level it will be one of the states in the US and on the city level it will be one of the cities in the randomly selected state.
 
 To get 20 persons with random data as described above simply write:
 
@@ -13,7 +15,7 @@ To get 20 persons with random data as described above simply write:
 >                 })
 >                 .Take(20);
 
-The class `MockingDataGenerator` is the heart of the library and exposes the most important features.
+The class `MockingDataGenerator` is the starting point in the library and exposes the most important features.
 
 ## RandomGenerator
 This class can generate a range of different numbers and texts. It's a helper class used throughout the library, but can also be used directly if needed.
